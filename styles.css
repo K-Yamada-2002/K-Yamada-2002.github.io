@@ -545,7 +545,24 @@ p + p {
   max-width: 860px;
   margin-top: 46px;
   border-top: 1px solid var(--line);
+}
+
+.entry-list,
+.research-section {
   animation: rise-in var(--slow) var(--ease) 140ms both;
+}
+
+.research-section {
+  margin-top: 40px;
+}
+
+.research-section > .entry-list {
+  margin-top: 14px;
+  animation: none;
+}
+
+.research-section > .entry-list h3 {
+  font-size: 1.16rem;
 }
 
 .contact-list {
